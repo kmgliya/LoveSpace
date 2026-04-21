@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Love</string>
+    <string name="widget_calendar_label">Календарь свиданий</string>
+    <string name="widget_jar_label">Банка нежности</string>
+    <string name="widget_goal_label">Общая цель</string>
+    <string name="widget_question_label">Вопрос дня</string>
+    <string name="widget_calendar_empty">Нажмите и укажите дату в приложении</string>
+    <string name="widget_jar_empty">Добавьте тёплые слова в приложении</string>
+    <string name="widget_goal_empty">Добавьте цель в приложении</string>
+    <string name="widget_question_empty">Откройте приложение — вопрос дня</string>
+</resources>
